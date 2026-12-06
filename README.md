@@ -210,6 +210,15 @@ agent tool call ──► lib/fusion.js ──► <queueDir>/f360-bridge/inbox/<
 - Before every release: bump `package.json` `version`, run the local tests, check `npm pack
   --dry-run` file list, and re-verify the Fusion/API notes against Autodesk's current
   documentation (Fusion changes its API between releases).
+- **Getting listed in a plugin marketplace**: publishing to npm does not list the plugin anywhere.
+  The community list behind dshmarket / awesome-dsh-plugin.com is
+  [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) —
+  add one entry in a pull request; merged entries usually appear within a day and are also served to
+  Harness' Discover tab through `https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json` when
+  that index source is enabled.
+
+A step-by-step first-time walkthrough (in Chinese) — GitHub account, push, tags, `npm publish`,
+marketplace listing and common pitfalls — is in [docs/GITHUB.md](docs/GITHUB.md).
 
 ## Development
 

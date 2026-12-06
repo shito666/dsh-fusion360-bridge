@@ -16,7 +16,7 @@
     "addin/*",
     "cordis.patch.yml",
     "locale/*.json",
-    "docs/DETAIL.md",
+    "docs/*.md",
     "icon.svg",
     "README.md",
     "SECURITY.md",
