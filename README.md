@@ -93,6 +93,13 @@ directory and picked up by **Utilities > Add-Ins**.
 Restart Fusion after the add-in has been provisioned or updated, then run it again from the
 Add-Ins dialog.
 
+**Do this once and never think about it again:** in the same Add-Ins dialog, tick
+**Run on Startup** for `DSHBridge`. Fusion remembers the setting, so the bridge loads with every
+Fusion start and no manual step is needed afterwards. (The manifest still ships
+`runOnStartup: false`, so an install never starts the add-in behind your back; the tick is your
+explicit opt-in. A Fusion update can reset it — re-tick if the bridge stops answering after an
+upgrade.)
+
 ## Quick start
 
 1. Open or create a document in Fusion 360.

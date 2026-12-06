@@ -38,6 +38,7 @@ lose. The plugin makes no network requests and collects no telemetry; see the RE
 - Windows with Autodesk Fusion 360 installed.
 - The DSHBridge add-in run once in **Utilities > Add-Ins** — Fusion offers no supported external
   way to start it, and it is installed with `runOnStartup: false` so it never starts by itself.
+  Tick **Run on Startup** for it in the same dialog to skip the manual step on later launches.
 - DeepSeek Harness `>= 0.2.2-rc.5 < 0.3.0`. No Python is needed on the host: code runs in
   Fusion's own embedded interpreter.
 
