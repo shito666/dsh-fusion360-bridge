@@ -64,7 +64,7 @@ dsh plugin --profile <profile> add dsh-fusion360-bridge
 From a GitHub checkout / local directory (development or pre-release):
 
 ```bash
-git clone https://github.com/<you>/dsh-fusion360-bridge.git
+git clone https://github.com/shito666/dsh-fusion360-bridge.git
 npm pack        # or install the directory directly
 ```
 
