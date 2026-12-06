@@ -185,6 +185,7 @@ agent tool call ──► lib/fusion.js ──► <queueDir>/f360-bridge/inbox/<
 | `in-flight: 1` and no result | A command is still running inside Fusion; wait, then check `f360_state`. |
 | Add-in not installed | Run `f360_provision_addin`, restart Fusion, run the add-in once. |
 | `Permission denied` writing AddIns | Harness needs access outside the workspace for provisioning; install the bundle with approval or copy the three `addin/` files manually. |
+| `SyntaxError: invalid non-printable character U+FEFF` | The `.py` you passed to `f360_exec` was saved as UTF-8 **with BOM** (common from PowerShell `Out-File -Encoding utf8`). Rewrite it as UTF-8 without BOM / ASCII. |
 
 ## Feedback, bugs and ideas
 
