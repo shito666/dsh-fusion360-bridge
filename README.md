@@ -200,7 +200,10 @@ agent tool call ──► lib/fusion.js ──► <queueDir>/f360-bridge/inbox/<
   Fusion version, OS build, Harness version, repro steps and the last part of
   `f360-bridge/bridge.log`; without those the report is not actionable and the form will not
   submit.
-- **Usage questions / feature wishes** → GitHub Discussions.
+- **Usage feedback, rough edges, feature ideas** → open the **Feedback / feature idea** issue
+  form. "I installed it, tried X, got stuck at Y" is exactly the kind of note that improves the
+  setup instructions, so don't hold back.
+- **Open-ended discussion / show your work** → GitHub Discussions.
 - **Security issues** → please **do not** open a public issue; see [SECURITY.md](SECURITY.md).
 - Before reporting, run `f360_state` and attach its output — it covers most "does not connect"
   cases. Reports are triaged as *machine/environment issue*, *version mismatch*, or *code defect*

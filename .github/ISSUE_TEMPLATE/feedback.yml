@@ -1,0 +1,68 @@
+name: Feedback / feature idea
+description: Tell us how the bridge worked for you, what got in the way, or what you wish it did.
+title: "[feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for **usage feedback, rough edges and feature ideas** — it is not a bug
+        report. If something is broken (no connection, traceback, broken export), please use the
+        **Bug report** form instead so the environment details come along.
+
+        Short answers are fine. A "I installed it, tried X, got stuck at Y" note is already
+        useful: it tells us where the setup instructions lose people.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback is this?
+      options:
+        - It worked — here is what I used it for
+        - Setup / first-run friction
+        - Modelling result was wrong or surprising
+        - Performance / timeouts
+        - Feature idea
+        - Documentation is unclear or missing something
+    validations:
+      required: true
+
+  - type: textarea
+    id: story
+    attributes:
+      label: What did you try to do, and what happened?
+      description: Plain words are fine. Include the prompt you gave the agent if it matters.
+      placeholder: |
+        I asked the agent to model a bracket and export STEP. Installation worked, but I could
+        not tell whether the bridge was connected until I ran f360_state. Then ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would make it better?
+      description: Optional — a feature, a different default, a clearer message, a docs example.
+
+  - type: input
+    id: env
+    attributes:
+      label: Environment (optional)
+      description: "Fusion version / DSH version / plugin version, if relevant."
+      placeholder: "Fusion 2707.1.23, DSH 0.2.2-rc.5, plugin 0.2.0"
+
+  - type: input
+    id: contact
+    attributes:
+      label: Contact (optional)
+      description: How to reach you for follow-up questions — GitHub handle, email, or a chat name.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: This is feedback or an idea, not a bug report.
+          required: true
+        - label: I removed private data (paths, tokens, document names) from what I pasted.
+          required: true
