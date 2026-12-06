@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Fusion 360 bridge",
+    "description": "Drive Autodesk Fusion 360 from DeepSeek Harness: provisions the DSHBridge add-in and registers f360_* tools that run Python against Fusion's API.",
+    "detail": "docs/DETAIL.md"
+  }
+}

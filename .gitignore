@@ -1,0 +1,31 @@
+node_modules/
+*.tgz
+*.tar.gz
+.pnpm-debug.log*
+pnpm-lock.yaml
+package-lock.json
+.DS_Store
+Thumbs.db
+
+# Local logs, caches and backups must never be published
+*.log
+logs/
+backups/
+.tmp/
+tmp/
+.cache/
+coverage/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+secrets.*
+!docs/examples/**
+
+# Local Harness/queue data accidentally copied in
+f360-bridge/
+*.cmd.json
+*.result.json

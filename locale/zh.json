@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Fusion 360 桥接",
+    "description": "让 DeepSeek Harness 直接驱动 Autodesk Fusion 360：自动部署 DSHBridge 插件，并注册一组执行 Fusion Python API 的 f360_* 工具。",
+    "detail": "docs/DETAIL.md"
+  }
+}

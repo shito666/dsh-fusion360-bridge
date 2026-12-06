@@ -1,0 +1,123 @@
+name: Bug report
+description: Something does not work — the bridge, a tool, the add-in, or an exported file.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. This form requires the environment facts needed to reproduce the
+        problem; without them the report is closed as not actionable.
+
+        Before submitting, run `f360_state` and paste its output below — it answers most
+        "does not connect" cases.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: What is broken?
+      options:
+        - Bridge does not connect (f360_state / f360_ping fails or times out)
+        - f360_exec fails or returns a Python traceback
+        - f360_export fails or produces a broken file
+        - Add-in does not install / does not appear in Fusion
+        - A safety switch behaves unexpectedly
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: fusion-version
+    attributes:
+      label: Fusion 360 version
+      description: "Fusion menu: Help > About (e.g. 2707.1.23)."
+      placeholder: "2707.1.23"
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Windows version and build
+      description: "Settings > System > About, or run: winver"
+      placeholder: "Windows 11 23H2, build 22631.4460"
+    validations:
+      required: true
+
+  - type: input
+    id: harness-version
+    attributes:
+      label: DeepSeek Harness version
+      description: "The version shown in the Harness About dialog / dsh --version."
+      placeholder: "0.2.2-rc.5"
+    validations:
+      required: true
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version
+      description: "package.json version (e.g. 0.1.0) and, if known, the add-in version from f360_state."
+      placeholder: "0.1.0 / add-in 1.6.1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps. Include the exact tool call or prompt when possible.
+      placeholder: |
+        1. Open document "part" in Fusion.
+        2. Call f360_exec with code: ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result / error text
+      description: Paste the tool output or traceback verbatim.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: state
+    attributes:
+      label: f360_state output
+      description: Run the f360_state tool and paste its output.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Bridge log tail
+      description: |
+        Paste the last ~50 lines of `<queueDir>/f360-bridge/bridge.log`, or the matching
+        `outbox/<id>.result.json` for a failing command. Remove anything private first.
+      render: text
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The DSHBridge add-in was run manually in Utilities > Add-Ins (it does not auto-start).
+          required: true
+        - label: I searched existing issues and discussions for this problem.
+          required: true
+        - label: I removed private data (paths, tokens, document names) from the pasted output.
+          required: true

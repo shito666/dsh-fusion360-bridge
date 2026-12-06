@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "DSHBridge",
+  "author": "DeepSeek Harness",
+  "description": {
+    "": "File-driven command bridge: watches the DSH workspace inbox and executes Fusion API commands for the harness."
+  },
+  "version": "1.6.1",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": false
+}

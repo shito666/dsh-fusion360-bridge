@@ -1,0 +1,60 @@
+{
+  "name": "dsh-fusion360-bridge",
+  "version": "0.2.0",
+  "description": "Drive Autodesk Fusion 360 from DeepSeek Harness: a Host bundle that auto-provisions the DSHBridge add-in and registers f360_* tools backed by a file-based command bridge.",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib/*.js",
+    "addin/*",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "icon.svg",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --check index.js && node test/smoke.mjs",
+    "pack:check": "npm pack --dry-run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/<you>/dsh-fusion360-bridge.git"
+  },
+  "homepage": "https://github.com/<you>/dsh-fusion360-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/<you>/dsh-fusion360-bridge/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "platforms": ["win32"]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "node": ">=24.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "fusion360",
+    "autodesk",
+    "cad",
+    "agent-tools"
+  ],
+  "license": "MIT"
+}
